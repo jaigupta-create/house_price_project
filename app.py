@@ -57,6 +57,4 @@ if st.button("Calculate Estimated Price"):
     prediction = model.predict(input_df)
     
     # Show result
-    st.success(f"### Estimated Sale Price: ${prediction[0]:,.2f}")
-    
-    st.info("This prediction is based on the Random Forest model trained for your college project.")
+    st.success(f"### Estimated Sale Price: ₹{prediction[0]:,.2f}")
